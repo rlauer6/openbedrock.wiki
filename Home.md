@@ -1,6 +1,8 @@
-<img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
+# Perl Developers
 
-# We're looking for some contributors...there's some interest work to do.
+Interested in contributing?  Here's your opportunity to be part of an open source project.
+
+<img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
 
 * Clean-up the Perl code
 * Make it faster!
