@@ -1,1 +1,1 @@
-Welcome to the openbedrock wiki!
+See [http://twiki.openbedrock.net](http://twiki.openbedrock.net) for the official Wiki.
