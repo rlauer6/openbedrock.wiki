@@ -7,7 +7,7 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 * Clean-up the Perl code
 * Make it faster!
 * More cookbook recipes
-* Create plugins
+* Create Bedrock plugins
 * Report bugs
 * **Debian package maintainer** - Help!
 
