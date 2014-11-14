@@ -9,7 +9,7 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 * More cookbook recipes
 * Create plugins
 * Report bugs
-* Debian package maintainer
+* **Debian package maintainer**
 
 _See [http://twiki.openbedrock.net](http://twiki.openbedrock.net) for the official Wiki._
 
