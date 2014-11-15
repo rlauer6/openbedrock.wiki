@@ -25,7 +25,8 @@ Select a record from the database and return as JSON string (with mime-type of `
 ```
 <sqlselect "select * from customer where id = ?" 
             --bind=$input.id
-            --define-var="result"></sqlselect>
+            --define-var="result">
+</sqlselect>
 <var --json $result>
 ```
 
