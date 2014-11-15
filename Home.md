@@ -20,6 +20,8 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 
 `foo.jroc`
 
+Select a record from the database and return as JSON string (with mime-type of `application/json`)
+
 ```
 <sqlselect "select * from customer where id = ?" 
             --bind=$input.id
@@ -29,21 +31,20 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 
 # A Simple Web Page
 
+Read a record set from the database and display a web page...
+
 ```
 <html>
 <body>
 <h1>Customer Info</h1>
-<sqlselect "select * from customer where id = ?">
+<sqlselect "select * from customer where customer_name like ?">
 <div>
-<label for="customer_name">Customer Name:</label><input type="text" name="customer_name" value="<var $customer_name><br>
-<label for="customer_phone">Customer Phone:</label><input type="text" name="customer_phone" value="<var $customer_phone><br>
-</sqlselect>
+<label for="customer_name">Customer Name:</label>
+<input type="text" name="customer_name" value="<var $customer_name><br>
+<label for="customer_phone">Customer Phone:</label>
+<input type="text" name="customer_phone" value="<var $customer_phone><br>
 </div>
-<div>
-<label for="customer_name">Customer Name:</label><input type="text" name="customer_name" value="<var $customer_name><br>
-<label for="customer_phone">Customer Phone:</label><input type="text" name="customer_phone" value="<var $customer_phone><br>
 </sqlselect>
-</div>
 </body>
 </html>
 
