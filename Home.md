@@ -54,7 +54,7 @@ Read a record set from the database and display a web page...
 
 # Bedrock Tags
 
-[See them all here..](http://twiki.openbedrock.net)
+[See them all here..](http://bedrock.openbedrock.net/bedrock/tag)
 
 ```
 <var>
