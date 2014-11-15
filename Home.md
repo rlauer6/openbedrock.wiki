@@ -38,7 +38,8 @@ Read a record set from the database and display a web page...
 <html>
 <body>
 <h1>Customer Info</h1>
-<sqlselect "select * from customer where customer_name like ?">
+<sqlselect "select customer_name, customer_phone from customer where customer_name like ?"
+            --bind = $input.name>
 <div>
 <label for="customer_name">Customer Name:</label>
 <input type="text" name="customer_name" value="<var $customer_name>"><br>
