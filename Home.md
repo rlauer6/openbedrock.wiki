@@ -2,6 +2,8 @@
 
 Interested in contributing?  Here's your opportunity to be part of an open source project.  [Contact Us](http://twiki.openbedrock.net/twiki/bin/view/Bedrock/BedrockContactUs) 
 
+<img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
+
 # Why Bedrock?
 
 * It's easy
@@ -12,7 +14,20 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
   * Use it to create web pages
   * Use it for templating
 
-<img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
+# Examples:
+
+## A JSON Service
+
+`foo.jroc`
+
+```
+<sqlselect "select * from customer where id = ?" 
+            --bind=$input.id
+            --define-var="result"></sqlselect>
+<var --json $result>
+```
+
+# We Need Help!
 
 * Clean-up the Perl code
 * Make it faster!
