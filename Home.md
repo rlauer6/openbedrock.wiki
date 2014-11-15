@@ -1,6 +1,16 @@
 # Hey Perl Developers!
 
-Interested in contributing?  Here's your opportunity to be part of an open source project.  [Contact Us](http://twiki.openbedrock.net/twiki/bin/view/Bedrock/BedrockContactUs)
+Interested in contributing?  Here's your opportunity to be part of an open source project.  [Contact Us](http://twiki.openbedrock.net/twiki/bin/view/Bedrock/BedrockContactUs) 
+
+# Why Bedrock?
+
+* It's easy
+* It's fun
+* It's extensible
+* It's versatile
+  * Use it to create AJAX services
+  * Use it to create web pages
+  * Use it for templating
 
 <img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
 
