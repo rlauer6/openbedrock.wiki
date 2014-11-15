@@ -27,6 +27,40 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 <var --json $result>
 ```
 
+# A Simple Web Page
+
+```
+<html>
+<body>
+<h1>Customer Info</h1>
+<sqlselect "select * from customer where id = ?">
+<div>
+<label for="customer_name">Customer Name:</label><input type="text" name="customer_name" value="<var $customer_name><br>
+<label for="customer_phone">Customer Phone:</label><input type="text" name="customer_phone" value="<var $customer_phone><br>
+</sqlselect>
+</div>
+<div>
+<label for="customer_name">Customer Name:</label><input type="text" name="customer_name" value="<var $customer_name><br>
+<label for="customer_phone">Customer Phone:</label><input type="text" name="customer_phone" value="<var $customer_phone><br>
+</sqlselect>
+</div>
+</body>
+</html>
+
+```
+
+# Bedrock Tags
+
+[See them all here..](http://twiki.openbedrock.net)
+
+```
+<var>
+<foreach>, <if>, <unless>, <while>
+<sql>, <sqlselect>
+<plugin>, <pebble>
+<try>, <catch>
+```
+
 # We Need Help!
 
 * Clean-up the Perl code
