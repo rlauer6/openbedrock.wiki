@@ -41,9 +41,9 @@ Read a record set from the database and display a web page...
 <sqlselect "select * from customer where customer_name like ?">
 <div>
 <label for="customer_name">Customer Name:</label>
-<input type="text" name="customer_name" value="<var $customer_name><br>
+<input type="text" name="customer_name" value="<var $customer_name>"><br>
 <label for="customer_phone">Customer Phone:</label>
-<input type="text" name="customer_phone" value="<var $customer_phone><br>
+<input type="text" name="customer_phone" value="<var $customer_phone>"><br>
 </div>
 </sqlselect>
 </body>
