@@ -1,8 +1,12 @@
-# Hey Perl Developers!
+# Hey Web Developers!
 
-Interested in contributing?  Here's your opportunity to be part of an open source project.  [Contact Us](http://twiki.openbedrock.net/twiki/bin/view/Bedrock/BedrockContactUs) 
+Interested in contributing?  Here's your opportunity to be part of an open source project.
 
-<img src="src/main/bedrock/img/bedrock.jpg" />
+![Bedrock](https://raw.githubusercontent.com/rlauer6/openbedrock/src/main/bedrock/img/bedrock.jpg)
+
+# Try Bedrock
+
+[Docker Images](https://hub.docker.com/r/rlauer/openbedrock)
 
 # Why Bedrock?
 
@@ -10,7 +14,7 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 * It's fun
 * It's extensible
 * It's versatile
-  * Use it to create AJAX services
+  * Use it to create or prototype RESTful services
   * Use it to create web pages
   * Use it for templating
 
@@ -54,8 +58,6 @@ Read a record set from the database and display a web page...
 
 # Bedrock Tags
 
-[See them all here..](http://bedrock.openbedrock.net/bedrock/tag)
-
 ```
 <var>
 <foreach>, <if>, <unless>, <while>
@@ -64,14 +66,12 @@ Read a record set from the database and display a web page...
 <try>, <catch>
 ```
 
-# We Need Help!
+# Opportunities to Contribute
 
 * Clean-up the Perl code
 * Make it faster!
 * **More cookbook recipes**
 * Create Bedrock plugins
 * Report bugs
-* **Debian package maintainer** - Help!
-
-_See [http://twiki.openbedrock.net](http://twiki.openbedrock.net) for the official Wiki._
+* **Debian package maintainer**
 
