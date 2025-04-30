@@ -1,3 +1,5 @@
+![Bedrock](https://raw.githubusercontent.com/rlauer6/openbedrock/master/src/main/bedrock/img/bedrock.jpg)
+
 # Hey Web Developers!
 
 Interested in contributing?  Here's your opportunity to be part of an open source project.
