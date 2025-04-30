@@ -1,10 +1,6 @@
 ![Bedrock](https://raw.githubusercontent.com/rlauer6/openbedrock/master/src/main/bedrock/img/bedrock.jpg)
 
-# Hey Web Developers!
-
-Interested in contributing?  Here's your opportunity to be part of an open source project.
-
-![Bedrock](https://raw.githubusercontent.com/rlauer6/openbedrock/master/src/main/bedrock/img/bedrock.jpg)
+_Interested in contributing?  Here's your opportunity to be part of an open source project._
 
 # Try Bedrock
 
@@ -15,6 +11,7 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 * It's easy
 * It's fun
 * It's extensible
+  - Write your own plugins in Perl
 * It's versatile
   * Use it to create or prototype RESTful services
   * Use it to create web pages
@@ -24,7 +21,7 @@ Interested in contributing?  Here's your opportunity to be part of an open sourc
 
 ## A JSON Service
 
-`foo.jroc`
+`customer.jroc`
 
 Select a record from the database and return as JSON string (with mime-type of `application/json`)
 
@@ -42,20 +39,19 @@ Read a record set from the database and display a web page...
 
 ```
 <html>
-<body>
-<h1>Customer Info</h1>
+  <body>
+    <h1>Customer Info</h1>
 <sqlselect "select customer_name, customer_phone from customer where customer_name like ?"
             --bind = $input.name>
-<div>
-<label for="customer_name">Customer Name:</label>
-<input type="text" name="customer_name" value="<var $customer_name>"><br>
-<label for="customer_phone">Customer Phone:</label>
-<input type="text" name="customer_phone" value="<var $customer_phone>"><br>
-</div>
+    <div>
+      <label for="customer_name">Customer Name:</label>
+      <input type="text" name="customer_name" value="<var $customer_name>"><br>
+      <label for="customer_phone">Customer Phone:</label>
+      <input type="text" name="customer_phone" value="<var $customer_phone>"><br>
+    </div>
 </sqlselect>
-</body>
+  </body>
 </html>
-
 ```
 
 # Bedrock Tags
@@ -70,10 +66,10 @@ Read a record set from the database and display a web page...
 
 # Opportunities to Contribute
 
-* Clean-up the Perl code
-* Make it faster!
+* Optimizations
+* Documentation
 * **More cookbook recipes**
-* Create Bedrock plugins
+* New plugins
 * Report bugs
 * **Debian package maintainer**
 
