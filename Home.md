@@ -2,7 +2,7 @@
 
 Interested in contributing?  Here's your opportunity to be part of an open source project.  [Contact Us](http://twiki.openbedrock.net/twiki/bin/view/Bedrock/BedrockContactUs) 
 
-<img src="http://twiki.openbedrock.net/twiki/pub/Bedrock/BedrockLogos/caveman-wheel-x150.png"/>
+<img src="src/main/bedrock/img/bedrock.jpg" />
 
 # Why Bedrock?
 
